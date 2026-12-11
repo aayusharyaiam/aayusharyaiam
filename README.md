@@ -158,6 +158,7 @@ Platforms developed for institutions, organizations and technical events.
 
 | Role | Organization |
 | :--- | :--- |
+| Web Development Head | Technika '27 |
 | Web Development Co-Head | Technika '26 |
 | Web Development Co-Head | Prakrida '26 |
 | Co-Webmaster | IEEE Student Branch, BIT Patna |
@@ -195,7 +196,7 @@ Platforms developed for institutions, organizations and technical events.
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=aayusharyaiam&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=aayusharyaiam&bg_color=1a1b27&color=70a5fd&line=38bdae&point=ffffff&area=true&hide_border=true)](https://github.com/aayusharyaiam)
 
 </div>
 
@@ -203,7 +204,7 @@ Platforms developed for institutions, organizations and technical events.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=aayusharyaiam&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=6" alt="GitHub Trophies" />
+[![GitHub Trophies](https://github-profile-trophy-kannan.vercel.app/?username=aayusharyaiam&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
