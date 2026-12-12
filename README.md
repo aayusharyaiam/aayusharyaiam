@@ -200,14 +200,6 @@ Platforms developed for institutions, organizations and technical events.
 
 </div>
 
-### 🏆 GitHub Trophies
-
-<div align="center">
-
-[![GitHub Trophies](https://github-profile-trophy-kannan.vercel.app/?username=aayusharyaiam&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
 ### 🔝 Top Contributed Repositories
 
 <div align="center">
