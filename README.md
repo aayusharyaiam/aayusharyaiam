@@ -183,9 +183,9 @@ I'm **Aayush Arya**, a Full-Stack Developer and third-year ECE undergraduate at 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=aayusharyaiam&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&show_icons=true" alt="GitHub Stats" />
+<img width="49%" src="./assets/github-stats.svg" alt="GitHub Stats" />
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=aayusharyaiam&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
+<img width="49%" src="./assets/top-languages.svg" alt="Top Languages" />
 
 <br/><br/>
 
