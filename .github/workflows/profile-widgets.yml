@@ -1,0 +1,132 @@
+name: Refresh profile widgets
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 2 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-widgets
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate contribution and repository SVGs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_USERNAME: aayusharyaiam
+        run: |
+          python3 - <<'PY'
+          import datetime, html, json, os, pathlib, urllib.request
+
+          token = os.environ["GH_TOKEN"]
+          login = os.environ["PROFILE_USERNAME"]
+          query = """
+          query($login: String!) {
+            user(login: $login) {
+              contributionsCollection {
+                contributionCalendar {
+                  totalContributions
+                  weeks {
+                    contributionDays { date weekday contributionCount }
+                  }
+                }
+                commitContributionsByRepository(maxRepositories: 100) {
+                  repository { nameWithOwner isPrivate }
+                  contributions { totalCount }
+                }
+              }
+            }
+          }
+          """
+          body = json.dumps({"query": query, "variables": {"login": login}}).encode()
+          req = urllib.request.Request(
+              "https://api.github.com/graphql", data=body,
+              headers={"Authorization": "Bearer " + token,
+                       "Content-Type": "application/json", "User-Agent": "ProfileWidgets"},
+              method="POST")
+          with urllib.request.urlopen(req, timeout=30) as resp:
+              data = json.load(resp)
+          if data.get("errors") or not data.get("data", {}).get("user"):
+              raise RuntimeError("GitHub GraphQL query did not return contributions; check Actions permissions")
+          collection = data["data"]["user"]["contributionsCollection"]
+          calendar = collection["contributionCalendar"]
+          repos = sorted(
+              [(r["repository"]["nameWithOwner"], r["contributions"]["totalCount"])
+               for r in collection["commitContributionsByRepository"]
+               if not r["repository"]["isPrivate"]],
+              key=lambda r: (-r[1], r[0].lower()))[:5]
+
+          BG, BORDER, FG, MUTED, ACCENT = "#1a1b27", "#303445", "#c0caf5", "#9aa5ce", "#36BCF7"
+          palette = ["#272b3c", "#235969", "#268b9a", "#2db4bc", "#36d9cf"]
+          def esc(value):
+              return html.escape(str(value), quote=True)
+          def text(x, y, value, size=13, fill=FG, weight="400", anchor="start"):
+              return f'<text x="{x}" y="{y}" font-family="Arial,Helvetica,sans-serif" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}" fill="{fill}">{esc(value)}</text>'
+          def svg_open(w, h, label):
+              return [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{esc(label)}">',
+                      f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="{BG}" stroke="{BORDER}"/>']
+          def rect(x, y, w, h, fill, radius=3):
+              return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="{fill}"/>'
+
+          weeks = calendar["weeks"]
+          highest = max((d["contributionCount"] for w in weeks for d in w["contributionDays"]), default=0)
+          width, height, step = max(780, 38 + len(weeks) * 13), 187, 13
+          out = svg_open(width, height, "GitHub contribution activity")
+          out += [text(18, 27, "Contribution activity", 18, ACCENT, "700"),
+                  text(18, 47, f'{calendar["totalContributions"]:,} contributions visible to GitHub in the last year', 12, MUTED)]
+          for i, week in enumerate(weeks):
+              for day in week["contributionDays"]:
+                  n = day["contributionCount"]
+                  level = 0 if not n else min(4, max(1, (4*n + max(highest,1)-1)//max(highest,1)))
+                  x, y = 34 + i*step, 57 + int(day["weekday"])*step
+                  out.append(f'<rect x="{x}" y="{y}" width="10" height="10" rx="2" fill="{palette[level]}"><title>{esc(day["date"])}: {n} contributions</title></rect>')
+          for weekday, label in [(1, "M"), (3, "W"), (5, "F")]:
+              out.append(text(18, 65 + weekday*step, label, 10, MUTED))
+          out.append(text(width-136, 164, "Less", 10, MUTED))
+          for i, color in enumerate(palette):
+              out.append(rect(width-110+i*14, 155, 10, 10, color, 2))
+          out.append(text(width-24, 164, "More", 10, MUTED, anchor="end"))
+          out.append("</svg>")
+
+          root = pathlib.Path("assets")
+          root.mkdir(exist_ok=True)
+          root.joinpath("profile-contributions.svg").write_text("\n".join(out), encoding="utf-8")
+
+          width, height = 690, 255
+          out = svg_open(width, height, "Top public contributed repositories")
+          out += [text(18, 27, "Top contributed repositories", 18, ACCENT, "700"),
+                  text(18, 47, "Ranked by active commit days • last 12 months • public repositories", 12, MUTED)]
+          max_days = max((n for _, n in repos), default=1)
+          for i, (repo, days) in enumerate(repos):
+              y = 75 + i*33
+              short = repo if len(repo) <= 49 else repo[:46] + "…"
+              out.append(text(18, y, short, 12.5, FG, "600"))
+              out.append(rect(18, y+7, 560, 6, BORDER, 3))
+              out.append(rect(18, y+7, max(1, 560*days/max(max_days,1)), 6, ACCENT, 3))
+              out.append(text(670, y+8, f"{days} days", 12, MUTED, anchor="end"))
+          if not repos:
+              out.append(text(18, 87, "No public commit contributions available to this workflow.", 13, MUTED))
+          out.append("</svg>")
+          root.joinpath("top-contributed-repositories.svg").write_text("\n".join(out), encoding="utf-8")
+          PY
+
+      - name: Commit changed SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/profile-contributions.svg assets/top-contributed-repositories.svg
+          if git diff --cached --quiet; then
+            echo "Widgets unchanged; nothing to commit"
+            exit 0
+          fi
+          git commit -m "Refresh GitHub profile widgets"
+          git push
+
