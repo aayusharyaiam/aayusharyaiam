@@ -26,15 +26,12 @@
 
 ## 👨‍💻 About Me
 
-Hey! I'm **Aayush Arya**, a Full-Stack Developer and engineering undergraduate at **Birla Institute of Technology, Mesra**.
+I'm **Aayush Arya**, a Full-Stack Developer and third-year ECE undergraduate at **Birla Institute of Technology, Mesra (Patna Off-Campus)**. I build developer tools, independent products and live institutional platforms.
 
-I enjoy building software that goes beyond the repository — from independent products to real-world institutional platforms. My interests span frontend development, backend engineering, database architecture and cloud infrastructure.
-
-- 🔭 Currently building **Nudgepet**, **E-Progress Tracker** and institutional platforms.
-- 🌱 Exploring **System Design, Advanced Backend Engineering and DSA**.
-- 👯 Open to collaborating on **Open Source, SaaS and innovative digital products**.
-- 💬 Ask me about **React, Next.js, TypeScript, Golang and Full-Stack Development**.
-- 🎯 Open to software engineering internships, freelance opportunities and collaborations.
+- 🔭 Building **Agent Workflow**, **Nudgepet** and **E-Progress Tracker**.
+- 💻 Working with **React, Next.js, TypeScript, Go, Node.js and PostgreSQL**.
+- 🌱 Learning **System Design, Backend Engineering and DSA**.
+- 🎯 Open to software engineering internships, open-source collaboration and freelance opportunities.
 - ⚡ An ECE student who spends more time building software than circuits.
 
 > Build with purpose. Learn continuously. Ship things that matter.
@@ -45,24 +42,23 @@ I enjoy building software that goes beyond the repository — from independent p
 
 ### Independent Products
 
-Projects driven by curiosity, creativity and the desire to solve real problems.
-
-| Project | Repository |
-| :--- | :--- |
-| **Nudgepet** | [![Repository](https://img.shields.io/badge/View_Project-0D1117?style=flat-square&logo=github)](https://github.com/aayusharyaiam/Nudgepet) |
-| **E-Progress Tracker** | [![Repository](https://img.shields.io/badge/View_Project-0D1117?style=flat-square&logo=github)](https://github.com/aayusharyaiam/e-progress-tracker) |
+| Project | What it does | Repository |
+| :--- | :--- | :--- |
+| **Agent Workflow** | Provider-neutral AI coding workflow with local codebase mapping, isolated workers and independent verification; 15/15 integration tests passed. | [![Repository](https://img.shields.io/badge/View_Project-0D1117?style=flat-square&logo=github)](https://github.com/aayusharyaiam/agent-workflow) |
+| **Nudgepet** | Open-source desktop companion that alerts developers when AI coding agents need attention. | [![Repository](https://img.shields.io/badge/View_Project-0D1117?style=flat-square&logo=github)](https://github.com/aayusharyaiam/Nudgepet) |
+| **E-Progress Tracker** | Study library for YouTube lectures and playlists, with saved timestamps and progress tracking. | [![Repository](https://img.shields.io/badge/View_Project-0D1117?style=flat-square&logo=github)](https://github.com/aayusharyaiam/e-progress-tracker) |
 
 ### Real-World Institutional Projects
 
-Platforms developed for institutions, organizations and technical events.
-
 | Project | Organization / Purpose | Repository |
 | :--- | :--- | :--- |
-| **AIIMS Kalyani** | Institutional Web Project | [View Project](https://github.com/aayusharyaiam/AIIMS-Kalyani) |
-| **Technika '27** | Annual Technical Festival | [View Project](https://github.com/aayusharyaiam/Technika-27) |
-| **Technika '26** | Annual Technical Festival | [View Project](https://github.com/aayusharyaiam/technikna_2K25) |
-| **IVDC '27** | Institutional Conference Platform | [View Project](https://github.com/aayusharyaiam/IVDC-27) |
-| **PCDAV ERP** | Educational ERP System | [View Project](https://github.com/aayusharyaiam/PCDAV_erp) |
+| **Technika '26** | Official festival platform: event listings, registrations and participant dashboards | [View Project](https://github.com/aayusharyaiam/technikna_2K25) |
+| **Technika '27** | Annual technical festival; ongoing web team leadership | [View Project](https://github.com/aayusharyaiam/Technika-27) |
+| **AIIMS Kalyani** | Institutional web project | [View Project](https://github.com/aayusharyaiam/AIIMS-Kalyani) |
+| **IVDC '27** | Institutional conference platform | [View Project](https://github.com/aayusharyaiam/IVDC-27) |
+| **IMPACT** | Conference programme and information website | [View Portfolio](https://work.aayusharya.tech) |
+| **Prakrida '26** | Sports festival website with registrations, fixtures and results | [View Portfolio](https://work.aayusharya.tech) |
+| **PCDAV ERP** | Educational ERP system | [View Project](https://github.com/aayusharyaiam/PCDAV_erp) |
 
 <div align="center">
 
@@ -158,12 +154,16 @@ Platforms developed for institutions, organizations and technical events.
 
 | Role | Organization |
 | :--- | :--- |
-| Web Development Head | Technika '27 |
+| Web Development & Management Head | Technika '27 |
 | Web Development Co-Head | Technika '26 |
 | Web Development Co-Head | Prakrida '26 |
-| Co-Webmaster | IEEE Student Branch, BIT Patna |
+| Secretary (formerly Co-Webmaster) | IEEE Student Branch, BIT Patna |
+| Technical Secretary | Ignite Club |
+| Vice-President | DIVYA |
 | Summer Research Intern | Department of Aerospace Engineering, BIT Mesra |
-| Website Developer | IMPACT 2025 |
+| Website Developer | IMPACT |
+
+**Research:** Developed a real-time structural health monitoring digital twin using dual MEMS sensors and Python. Extended abstract accepted for oral presentation at **ISME 2026, IIT Guwahati**, scheduled December 29, 2026. [Repository](https://github.com/aayusharyaiam/digital-twin)
 
 ---
 
@@ -174,7 +174,8 @@ Platforms developed for institutions, organizations and technical events.
 - 🥈 **Second Place** — Technika Hackathon
 - 🥈 **Second Place** — Xordium Hackathon
 - 🥈 **Second Place** — Smart India Hackathon 2025, College Round
-- 🏅 **Finalist** — AtomQuest 1.0 by Atomberg
+- 🏅 **National Finalist (Solo)** — AtomQuest 1.0 by Atomberg
+- 🏅 **Advanced to Round 3 (Team)** — atomQUEST 2026 Hardware Challenge
 
 ---
 
@@ -196,7 +197,7 @@ Platforms developed for institutions, organizations and technical events.
 
 <div align="center">
 
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=aayusharyaiam&bg_color=1a1b27&color=70a5fd&line=38bdae&point=ffffff&area=true&hide_border=true)](https://github.com/aayusharyaiam)
+[![Contribution Graph](./assets/profile-contributions.svg)](https://github.com/aayusharyaiam#js-contribution-activity)
 
 </div>
 
@@ -204,7 +205,7 @@ Platforms developed for institutions, organizations and technical events.
 
 <div align="center">
 
-<img src="https://github-contributor-stats.vercel.app/api?username=aayusharyaiam&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" alt="Top Contributed Repositories" />
+<a href="https://github.com/aayusharyaiam?tab=repositories"><img src="./assets/top-contributed-repositories.svg" alt="Top Contributed Repositories by active commit days (last 12 months)" /></a>
 
 </div>
 
@@ -212,7 +213,7 @@ Platforms developed for institutions, organizations and technical events.
 
 ## 🌐 Let's Connect
 
-I'm always open to discussing new ideas, interesting projects, collaborations and opportunities.
+Open to collaborations, internships and interesting software projects.
 
 <div align="center">
 
@@ -229,7 +230,7 @@ I'm always open to discussing new ideas, interesting projects, collaborations an
 
 ## ☕ Support My Work
 
-If you find my projects useful or enjoy what I'm building, consider supporting my work. Your support helps me dedicate more time to building independent products, maintaining projects and exploring new ideas.
+If my projects are useful to you, a star, contribution or sponsorship helps me keep building.
 
 <div align="center">
 
@@ -253,3 +254,4 @@ If you find my projects useful or enjoy what I'm building, consider supporting m
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6C63FF,100:36BCF7&height=120&section=footer" />
 
 </div>
+
