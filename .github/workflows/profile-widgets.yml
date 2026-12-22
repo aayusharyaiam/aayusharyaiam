@@ -18,6 +18,86 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Generate public GitHub stats and language SVGs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_USERNAME: aayusharyaiam
+        run: |
+          python3 - <<'PY'
+          import collections, html, json, os, pathlib, urllib.request, urllib.parse
+
+          login = os.environ['PROFILE_USERNAME']
+          token = os.environ['GH_TOKEN']
+          def api(path):
+              req = urllib.request.Request('https://api.github.com'+path, headers={
+                  'Authorization': 'Bearer '+token, 'Accept': 'application/vnd.github+json',
+                  'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'ProfileWidgets'})
+              with urllib.request.urlopen(req, timeout=40) as response:
+                  return json.load(response)
+          profile = api('/users/'+login)
+          repos = []
+          page = 1
+          while True:
+              batch = api(f'/users/{login}/repos?type=owner&per_page=100&page={page}')
+              repos.extend(r for r in batch if not r['private'])
+              if len(batch) < 100:
+                  break
+              page += 1
+          own = [r for r in repos if not r['fork']]
+          totals = collections.Counter()
+          for r in own:
+              repo = urllib.parse.quote(r['name'], safe='')
+              totals.update(api(f'/repos/{login}/{repo}/languages'))
+
+          BG, BORDER, FG, MUTED, ACCENT = '#1a1b27', '#303445', '#c0caf5', '#9aa5ce', '#36BCF7'
+          colors = {'TypeScript':'#3178c6','JavaScript':'#f1e05a','Python':'#3572A5','HTML':'#e34c26','CSS':'#563d7c','Go':'#00ADD8','C':'#555555','C++':'#f34b7d','Shell':'#89e051','Java':'#b07219','Rust':'#dea584','Kotlin':'#A97BFF','SCSS':'#c6538c'}
+          def esc(value): return html.escape(str(value), quote=True)
+          def text(x,y,value,size=13,fill=FG,weight=400,anchor='start'):
+              return f'<text x="{x}" y="{y}" font-family="Arial,Helvetica,sans-serif" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}" fill="{fill}">{esc(value)}</text>'
+          def open_card(label):
+              return [f'<svg xmlns="http://www.w3.org/2000/svg" width="400" height="218" viewBox="0 0 400 218" role="img" aria-label="{esc(label)}">',f'<rect x=".5" y=".5" width="399" height="217" rx="12" fill="{BG}" stroke="{BORDER}"/>',text(18,29,label,18,ACCENT,700)]
+          def rect(x,y,w,h,fill):
+              return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="3" fill="{fill}"/>'
+          root = pathlib.Path('assets'); root.mkdir(exist_ok=True)
+          out = open_card('GitHub Stats')
+          out.append(text(18,49,'Public profile and original repositories',11,MUTED))
+          rows = [('Public repositories',len(repos)),('Original public repositories',len(own)),('Stars on original public repos',sum(r['stargazers_count'] for r in own)),('Forks of original public repos',sum(r['forks_count'] for r in own)),('Followers',profile['followers'])]
+          for i,(label,n) in enumerate(rows):
+              y=77+i*28; out += [text(18,y,label,13),text(380,y,f'{n:,}',14,ACCENT,700,'end')]
+          out.append('</svg>')
+          root.joinpath('github-stats.svg').write_text(chr(10).join(out),encoding='utf-8')
+
+          out = open_card('Top Languages')
+          out.append(text(18,49,'By code bytes in original public repositories',11,MUTED))
+          total = sum(totals.values())
+          items = totals.most_common(6)
+          rest=total-sum(n for _,n in items)
+          if rest: items.append(('Other',rest))
+          if total:
+              x=18
+              for lang,n in items:
+                  w=364*n/total; out.append(rect(round(x,2),66,round(w,2),9,colors.get(lang,'#9aa5ce'))); x+=w
+              for i,(lang,n) in enumerate(items):
+                  col,row=divmod(i,4); x=18+col*190; y=100+row*27
+                  out.append(rect(x,y-9,9,9,colors.get(lang,'#9aa5ce')))
+                  out.append(text(x+15,y,lang,12))
+                  out.append(text(x+173,y,f'{100*n/total:.1f}%',12,MUTED,400,'end'))
+          else:
+              out.append(text(18,105,'No public language data available.',13,MUTED))
+          out.append('</svg>')
+          root.joinpath('top-languages.svg').write_text(chr(10).join(out),encoding='utf-8')
+          PY
+
+      - name: Commit public stats and language cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-stats.svg assets/top-languages.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public profile stats and languages"
+            git push
+          fi
+
       - name: Generate contribution and repository SVGs
         env:
           GH_TOKEN: ${{ github.token }}
