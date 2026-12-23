@@ -3,7 +3,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6C63FF,100:36BCF7&height=220&section=header&text=Aayush%20Arya&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Independent%20Builder&descAlignY=60&descSize=18" />
+<a href="https://work.aayusharya.tech">
+  <img width="100%" src="./assets/Aayush_Arya_Banner_08_Swiss_Light_Right.png" alt="Aayush Arya | Full-Stack Developer | Next.js, React, TypeScript, Go" />
+</a>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Engineering+Undergraduate+%40+BIT+Mesra;Building+Real-World+Digital+Products;Turning+Ideas+Into+Software" alt="Typing SVG" />
