@@ -2,22 +2,22 @@
 <rect x=".5" y=".5" width="399" height="217" rx="12" fill="#1a1b27" stroke="#303445"/>
 <text x="18" y="29" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#36BCF7">Top Languages</text>
 <text x="18" y="49" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#9aa5ce">By code bytes in original public repositories</text>
-<rect x="18" y="66" width="255.99" height="9" rx="3" fill="#f1e05a"/>
-<rect x="273.99" y="66" width="49.09" height="9" rx="3" fill="#3572A5"/>
-<rect x="323.08" y="66" width="38.76" height="9" rx="3" fill="#3178c6"/>
-<rect x="361.85" y="66" width="8.7" height="9" rx="3" fill="#563d7c"/>
-<rect x="370.55" y="66" width="8.05" height="9" rx="3" fill="#e34c26"/>
-<rect x="378.6" y="66" width="1.0" height="9" rx="3" fill="#89e051"/>
-<rect x="379.6" y="66" width="2.4" height="9" rx="3" fill="#9aa5ce"/>
+<rect x="18" y="66" width="255.43" height="9" rx="3" fill="#f1e05a"/>
+<rect x="273.43" y="66" width="48.94" height="9" rx="3" fill="#3572A5"/>
+<rect x="322.37" y="66" width="39.54" height="9" rx="3" fill="#3178c6"/>
+<rect x="361.91" y="66" width="8.68" height="9" rx="3" fill="#563d7c"/>
+<rect x="370.58" y="66" width="8.03" height="9" rx="3" fill="#e34c26"/>
+<rect x="378.61" y="66" width="1.0" height="9" rx="3" fill="#89e051"/>
+<rect x="379.61" y="66" width="2.39" height="9" rx="3" fill="#9aa5ce"/>
 <rect x="18" y="91" width="9" height="9" rx="3" fill="#f1e05a"/>
 <text x="33" y="100" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#c0caf5">JavaScript</text>
-<text x="191" y="100" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#9aa5ce">70.3%</text>
+<text x="191" y="100" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#9aa5ce">70.2%</text>
 <rect x="18" y="118" width="9" height="9" rx="3" fill="#3572A5"/>
 <text x="33" y="127" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#c0caf5">Python</text>
-<text x="191" y="127" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#9aa5ce">13.5%</text>
+<text x="191" y="127" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#9aa5ce">13.4%</text>
 <rect x="18" y="145" width="9" height="9" rx="3" fill="#3178c6"/>
 <text x="33" y="154" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#c0caf5">TypeScript</text>
-<text x="191" y="154" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#9aa5ce">10.6%</text>
+<text x="191" y="154" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#9aa5ce">10.9%</text>
 <rect x="18" y="172" width="9" height="9" rx="3" fill="#563d7c"/>
 <text x="33" y="181" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#c0caf5">CSS</text>
 <text x="191" y="181" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="end" fill="#9aa5ce">2.4%</text>
