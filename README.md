@@ -15,7 +15,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://work.aayusharya.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aayusharyaiam)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aayush10738@gmail.com)
+[![Email](https://img.shields.io/badge/Email-0B57D0?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:connect@aayusharya.tech)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aayusharya_i_am)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=aayusharyaiam&color=36BCF7&style=flat-square&label=PROFILE+VIEWS)
@@ -224,7 +224,7 @@ Open to collaborations, internships and interesting software projects.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aayusharyaiam)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aayusharya_i_am)
 [![Pinterest](https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white)](https://pinterest.com/aayush10738)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aayush10738@gmail.com)
+[![Email](https://img.shields.io/badge/Email-0B57D0?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:connect@aayusharya.tech)
 
 </div>
 
