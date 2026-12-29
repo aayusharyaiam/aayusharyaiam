@@ -3,7 +3,7 @@ name: Refresh profile widgets
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 2 * * *"
+    - cron: "17 2,8,14,20 * * *"
 
 permissions:
   contents: write
@@ -17,6 +17,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Generate streak SVG
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_USERNAME: aayusharyaiam
+        run: python3 scripts/streak.py
 
       - name: Generate public GitHub stats and language SVGs
         env:
@@ -202,7 +208,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/profile-contributions.svg assets/top-contributed-repositories.svg
+          git add assets/github-streak.svg assets/profile-contributions.svg assets/top-contributed-repositories.svg
           if git diff --cached --quiet; then
             echo "Widgets unchanged; nothing to commit"
             exit 0

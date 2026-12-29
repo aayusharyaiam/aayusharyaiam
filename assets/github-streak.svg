@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 195" width="780" height="195" role="img" aria-label="Current streak: 13 days. Longest streak: 19 days.">
+<rect x=".5" y=".5" width="779" height="194" rx="12" fill="#1a1b27" stroke="#303445"/>
+<path d="M260 32V163M520 32V163" stroke="#303445"/>
+<text x="130" y="88" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#c0caf5">2,820</text>
+<text x="130" y="122" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#c0caf5">Total contributions</text>
+<text x="130" y="148" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#9aa5ce">Since Jun 2021</text>
+<circle cx="390" cy="74" r="42" fill="none" stroke="#36BCF7" stroke-width="5"/>
+<text x="390" y="85" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#c0caf5">13</text>
+<text x="390" y="142" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#36BCF7">Current streak</text>
+<text x="390" y="166" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#9aa5ce">Dec 17 – Dec 29</text>
+<text x="650" y="88" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#c0caf5">19</text>
+<text x="650" y="122" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#c0caf5">Longest streak</text>
+<text x="650" y="148" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#9aa5ce">Sep 10, 2024 – Sep 28, 2024</text>
+</svg>

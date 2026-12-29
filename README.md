@@ -191,7 +191,7 @@ I'm **Aayush Arya**, a Full-Stack Developer and third-year ECE undergraduate at 
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=aayusharyaiam&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img width="75%" src="./assets/github-streak.svg" alt="GitHub Streak" />
 
 </div>
 
